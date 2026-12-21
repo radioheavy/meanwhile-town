@@ -34,8 +34,14 @@ case "$TOOL" in
   *) exit 0 ;;
 esac
 
-# fire and forget: Claude never waits on the town
-( curl -s -m 4 -o /dev/null -X POST "$SERVER/api/signal" \
-    -H "Authorization: Bearer $KEY" -H 'content-type: application/json' \
-    --data "{\"kind\":\"$KIND\"}" >/dev/null 2>&1 & ) >/dev/null 2>&1
+# Claude never waits on the town: the signal goes out in the background and its answer is kept in a file.
+# The next step reads that file and, if something happened (a building, a monument, a new age, a world
+# milestone), shows one line in Claude Code.
+STATE="$(dirname "$CONF")"
+NOTE="$STATE/note"
+if [ -s "$NOTE" ]; then
+  MSG=$(head -c 300 "$NOTE" | tr -d '\000-\037"\\'); rm -f "$NOTE"
+  [ -n "$MSG" ] && printf '{"systemMessage":"%s"}\n' "$MSG"
+fi
+( sh "$(dirname "$0")/not.sh" "$SERVER" "$KEY" "$KIND" "$STATE" >/dev/null 2>&1 & ) >/dev/null 2>&1
 exit 0

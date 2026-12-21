@@ -11,7 +11,11 @@ claude plugin marketplace add radioheavy/meanwhile-town
 claude plugin install meanwhile-town@meanwhile-town
 ```
 
-Then found a town on [meanwhile.gripe/town.html](https://meanwhile.gripe/town.html). The page gives you one line that saves your town key to `~/.config/meanwhile/town`. Start a new Claude Code session and keep working.
+Type `/town` in Claude Code any time to open your town. To start, found a town on [meanwhile.gripe/town.html](https://meanwhile.gripe/town.html). The page gives you one line that saves your town key to `~/.config/meanwhile/town`. Start a new Claude Code session and keep working.
+
+## What you'll see
+
+Now and then one line in Claude Code: a building finished, a monument raised, a new age, or the map passing 10, 100, 1000 towns. Claude never waits for the town; the signal goes out in the background.
 
 ## What it sends
 
