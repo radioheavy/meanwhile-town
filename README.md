@@ -1,6 +1,6 @@
 # meanwhile town
 
-While Claude Code works, your town on [meanwhile.gripe](https://meanwhile.gripe) grows. Every edit is a brick, every passing test signs off a building, every failed test starts a small fire.
+While Claude Code works, your town on [meanwhile.gripe](https://meanwhile.gripe) grows. Every edit is a brick, every passing test finishes a building on the spot, every failed test starts a small fire. No tests in your project? Buildings still go up, they just take twice the edits.
 
 ## Install
 

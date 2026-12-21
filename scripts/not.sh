@@ -14,7 +14,7 @@ if [ -n "$AGE" ]; then MSG="meanwhile: the $(nth "$MON" "$MONS") stands. Your to
 elif [ -n "$MON" ]; then MSG="meanwhile: the $(nth "$MON" "$MONS") stands. Your town has finished all twelve ages."
 elif printf '%s' "$R" | grep -q '"k":"built"[^}]*"first":true'; then MSG="meanwhile: your first edit put up your first house. Keep working and your town keeps growing."
 elif printf '%s' "$R" | grep -q '"k":"built"[^}]*"grow":true'; then MSG="meanwhile: a building in your town got a new floor."
-elif printf '%s' "$R" | grep -q '"k":"built"'; then MSG="meanwhile: tests passed, a new building is finished in your town."
+elif printf '%s' "$R" | grep -q '"k":"built"'; then MSG="meanwhile: a new building is finished in your town."
 fi
 
 # the world's size, at most every 20 minutes: 10, 100, 1000 … towns
