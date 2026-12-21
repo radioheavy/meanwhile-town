@@ -1,0 +1,28 @@
+# meanwhile town
+
+While Claude Code works, your town on [meanwhile.gripe](https://meanwhile.gripe) grows. Every edit is a brick, every passing test signs off a building, every failed test starts a small fire.
+
+## Install
+
+In your terminal, once per computer:
+
+```sh
+claude plugin marketplace add radioheavy/meanwhile-town
+claude plugin install meanwhile-town@meanwhile-town
+```
+
+Then found a town on [meanwhile.gripe/town.html](https://meanwhile.gripe/town.html). The page gives you one line that saves your town key to `~/.config/meanwhile/town`. Start a new Claude Code session and keep working.
+
+## What it sends
+
+One word per step, to `https://meanwhile.gripe/api/signal`: `edit`, `pass`, `error` or `cmd`. Never code, file names, commands or output. The test-or-not decision is made on your machine by [`scripts/sinyal.sh`](scripts/sinyal.sh), which is short enough to read before installing.
+
+The server keeps your town's name, age, buildings and counts. No IP addresses, accounts or email.
+
+## Leave
+
+`claude plugin uninstall meanwhile-town` and delete `~/.config/meanwhile/town`.
+
+## License
+
+MIT

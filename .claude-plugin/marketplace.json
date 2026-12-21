@@ -1,0 +1,14 @@
+{
+  "name": "meanwhile-town",
+  "owner": {
+    "name": "radioheavy"
+  },
+  "plugins": [
+    {
+      "name": "meanwhile-town",
+      "source": "./",
+      "description": "While Claude works, your town on meanwhile.gripe grows."
+    }
+  ],
+  "description": "meanwhile.gripe: your town grows while Claude Code works."
+}
