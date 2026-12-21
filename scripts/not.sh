@@ -12,6 +12,7 @@ AGE=$(printf '%s' "$R" | grep -o '"k":"age","age":[0-9]*' | grep -o '[0-9]*$')
 MON=$(printf '%s' "$R" | grep -o '"k":"monument","age":[0-9]*' | grep -o '[0-9]*$')
 if [ -n "$AGE" ]; then MSG="meanwhile: the $(nth "$MON" "$MONS") stands. Your town enters the $(nth "$AGE" "$AGES") age."
 elif [ -n "$MON" ]; then MSG="meanwhile: the $(nth "$MON" "$MONS") stands. Your town has finished all twelve ages."
+elif printf '%s' "$R" | grep -q '"k":"built"[^}]*"first":true'; then MSG="meanwhile: your first edit put up your first house. Keep working and your town keeps growing."
 elif printf '%s' "$R" | grep -q '"k":"built"[^}]*"grow":true'; then MSG="meanwhile: a building in your town got a new floor."
 elif printf '%s' "$R" | grep -q '"k":"built"'; then MSG="meanwhile: tests passed, a new building is finished in your town."
 fi

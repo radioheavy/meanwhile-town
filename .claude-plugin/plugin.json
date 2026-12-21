@@ -1,6 +1,6 @@
 {
   "name": "meanwhile-town",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "While Claude works, your town on meanwhile.gripe grows. Sends only the kind of each step (edit, tests passed, error, command); never code, file names or commands.",
   "homepage": "https://meanwhile.gripe",
   "repository": "https://github.com/radioheavy/meanwhile-town",
